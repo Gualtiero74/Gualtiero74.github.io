@@ -194,35 +194,45 @@
   <div class="modal fade" id="form" tabindex="-1" aria-labelledby="designModalLabel" aria-hidden="true">
     <div class="modal-dialog">
       <div class="modal-content">
-        <form>
-          <div class="form-group">
-            <label for="Cognome">Cognome</label>
-            <input type="text" class="form-control" id="cognome" placeholder="Cognome">
-          </div>
-          <div class="form-group">
-            <label for="nome">Nome</label>
-            <input type="text" class="form-control" id="nome" placeholder="Nome">
-          </div>
-          <div class="form-group">
-            <label for="telefono">Telefono</label>
-            <input type="tel" class="form-control" id="telefono" placeholder="Telefono">
-          </div>
-          <div class="form-group">
-            <label for="mail">Mail</label>
-            <input type="email" class="form-control" id="mail" placeholder="Mail">
-          </div>
-          <div class="form-group">
-            <label for="messaggio">Messaggio</label>
-            <textarea name="messaggio" id="messaggio" class="form-control" rows="10" cols="30"></textarea>
-          </div>
-          <div class="form-check text-start my-3">
-  <input class="form-check-input" type="checkbox" id="privacyCheck" required>
-  <label class="form-check-label small" for="privacyCheck">
-    Ho letto e accetto l'<a href="#privacyModal" data-bs-toggle="modal" class="text-decoration-underline">Informativa sulla Privacy</a> e acconsento al trattamento dei dati per ricevere risposta.
-  </label>
-</div>
-          <button type="submit" class="btn btn-primary">Submit</button>
-        </form>
+        <form action="https://formsubmit.co" method="POST">
+  
+  <!-- Copia conoscenza sulla tua email personale -->
+  <input type="hidden" name="_cc" value="csharp.gualtiero@gmail.com">
+  
+  <!-- Oggetto personalizzato dell'email che riceverai -->
+  <input type="hidden" name="_subject" value="Nuovo messaggio dal sito gualtierocalabrese.it!">
+  
+  <!-- Disattiva il captcha esterno per un invio più pulito (opzionale) -->
+  <input type="hidden" name="_captcha" value="false">
+
+  <!-- Campi del tuo modulo (assicurati che abbiano l'attributo name) -->
+  <div class="mb-3">
+    <input type="text" name="Cognome" class="form-control" placeholder="Cognome" required>
+  </div>
+  <div class="mb-3">
+    <input type="text" name="Nome" class="form-control" placeholder="Nome" required>
+  </div>
+  <div class="mb-3">
+    <input type="tel" name="Telefono" class="form-control" placeholder="Telefono">
+  </div>
+  <div class="mb-3">
+    <input type="email" name="email" class="form-control" placeholder="Mail" required>
+  </div>
+  <div class="mb-3">
+    <textarea name="Messaggio" class="form-control" rows="4" placeholder="Messaggio" required></textarea>
+  </div>
+
+  <!-- Checkbox Privacy -->
+  <div class="form-check text-start my-3">
+    <input class="form-check-input" type="checkbox" id="privacyCheck" required>
+    <label class="form-check-label small" for="privacyCheck">
+      Ho letto e accetto l'<a href="#privacyModal" data-bs-toggle="modal" class="text-decoration-underline">Informativa sulla Privacy</a> e acconsento al trattamento dei dati per ricevere risposta.
+    </label>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Invia Messaggio</button>
+</form>
+
       </div>
     </div>
   </div>

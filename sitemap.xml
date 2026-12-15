@@ -1,9 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="http://sitemaps.org"
+        xmlns:xhtml="http://w3.org">
   <url>
-    <loc>https://www.gualtierocalabrese.it/</loc>
+    <loc>https://gualtierocalabrese.it</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://gualtierocalabrese.it</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gualtierocalabrese.it</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gualtierocalabrese.it</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gualtierocalabrese.it</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
-
